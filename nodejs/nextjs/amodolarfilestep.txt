@@ -1,0 +1,16 @@
+NODEJS
+    server.js //menjalankan diterminal $ node server.js
+    node_modules
+    src
+        controllers/
+            userControllers.js
+        routes/
+            userRoutes.js
+        models/
+            userModel.js (opsional, jika pakai database)
+        app.js
+    package.json
+
+
+Belajar Listining dan speaking b.inggris
+https://www.youtube.com/watch?v=_Ej9LsLfzks&list=PLidwpB4tEjt0H1ZuI-g-xn5tF0HO7EmKH
